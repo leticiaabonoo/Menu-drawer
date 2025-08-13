@@ -1,0 +1,10 @@
+{
+  "name": "Meu drawer",
+  "short_name": "Menu drawer",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3498db",
+  "description": "Um aplicativo de lista de tarefas simples, feito como um PWA."
+}
+
